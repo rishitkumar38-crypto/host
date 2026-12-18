@@ -1,24 +1,136 @@
-<html>
-    <head>
-        <title>Student Form</title>
-    </head>
-    <body>
-        <form>
-            <label for=aname>Enter your name here:</label><br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <style>
+        /* Reset default spacing and set font */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
-          <input type="text" name="sname" placeholder="Student name" id="aname"><br>
-        
-           <label for=aname>Enter your University mail here:</label><br>
-          <input type="text" name="sname" placeholder="University mail" id="aname"><br>
-          <br>
-           <label for=aname>Enter your Password here:</label><br>
-          <input type="password" name="ps" placeholder="Enter your password" id="aname"><br>
-          <br>
-           <label for=aname>Enter your number here:</label><br>
-          <input type="number" name="num" placeholder="Enter your number" id="aname"><br>
+        /* Center the form on a soft gradient background */
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
 
-           <input type="submit" name="num" placeholder="Enter your number"><br>
-           
+        /* Form card container */
+        .form-container {
+            background-color: #ffffff;
+            padding: 35px 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 420px;
+        }
+
+        .form-container h2 {
+            text-align: center;
+            color: #333333;
+            margin-bottom: 24px;
+            font-size: 24px;
+        }
+
+        /* Spacing for each field group */
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        /* Label styling */
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #444444;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Input field styling */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1.5px solid #cccccc;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #333333;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        /* Focus effect when clicking inside an input */
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus,
+        input[type="tel"]:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+        }
+
+        /* Submit button styling */
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, opacity 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            opacity: 0.92;
+            transform: translateY(-1px);
+        }
+
+        input[type="submit"]:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Student Registration</h2>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="sname">Student Name:</label>
+                <input type="text" name="sname" id="sname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="umail">University Email:</label>
+                <input type="email" name="umail" id="umail" placeholder="Enter your university email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" name="ps" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" name="num" id="phone" placeholder="Enter your number" required>
+            </div>
+
+            <input type="submit" value="Submit Form">
         </form>
-    </body>
+    </div>
+
+</body>
 </html>
